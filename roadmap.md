@@ -1,4 +1,8 @@
-# DIE DIE current tasks
-- [x] Prepare brand and product imagery.
-- [x] Create the Arabic-first static storefront and mobile layout.
-- [x] Verify navigation, imagery, desktop and mobile presentation, and project checks.
+# Storefront roadmap
+
+- [x] Arabic and English storefront with persistent language selection
+- [x] Catalog and product details with WhatsApp price requests
+- [x] Wholesale quote builder and contact page
+- [x] Responsive layout, accessibility and reduced-motion support
+- [ ] Set the real WhatsApp number in `src/config/site.ts`
+- [ ] Confirm `SITE_URL` for the production domain
