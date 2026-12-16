@@ -1196,6 +1196,11 @@ form > button {
   padding: 120px 0 70px;
   background: url("/images/scenes/hero-surface.webp") center bottom / cover;
 }
+@media (max-width: 900px) {
+  .hero {
+    background-image: url("/images/scenes/hero-surface-sm.webp");
+  }
+}
 .hero::before {
   content: "";
   position: absolute;

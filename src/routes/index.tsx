@@ -17,12 +17,34 @@ import { products } from "@/data/products";
 import { useLanguage } from "@/i18n";
 import { pageHead } from "@/config/site";
 export const Route = createFileRoute("/")({
-  head: () =>
-    pageHead(
+  head: () => {
+    const head = pageHead(
       "DIE DIE — لوازم الحلاقة الاحترافية",
       "موس حلاقة وشريط رقبة للمحلات والموزعين في ليبيا والوطن العربي.",
       "/",
-    ),
+    );
+    return {
+      ...head,
+      // Preload the hero backdrop: it is the largest paint on first load.
+      links: [
+        ...head.links,
+        {
+          rel: "preload",
+          as: "image",
+          href: "/images/scenes/hero-surface-sm.webp",
+          media: "(max-width: 900px)",
+          fetchPriority: "high",
+        },
+        {
+          rel: "preload",
+          as: "image",
+          href: "/images/scenes/hero-surface.webp",
+          media: "(min-width: 901px)",
+          fetchPriority: "high",
+        },
+      ],
+    };
+  },
   component: Home,
 });
 function Home() {
