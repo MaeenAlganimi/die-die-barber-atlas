@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Website structure
+- Keep the static storefront in the existing TanStack Start route structure and media in Lovable Asset pointers; this keeps the presentation lightweight without adding services it does not need.
